@@ -1,0 +1,35 @@
+/*
+ * anti-vibecoding · 统一设计令牌 (Unified Design Tokens)
+ * --------------------------------------------------------------
+ * 遵循 taste-skill / design-taste-frontend 的 Token 策略：
+ * 使用语义化 CSS 变量（--surface / --text-primary / --accent / 状态色），
+ * 便于在 light / dark 之间整体切换，并与其他遵循同一约定的 skill 对齐。
+ *
+ * 主题：tech-light —— 浅蓝 + 淡青底色，精致卡片 / 间距 / 阴影，层次清晰。
+ * 这是本 skill 内所有视觉产物（HTML 报告等）的唯一配色来源。
+ */
+:root {
+  /* 背景与表面 */
+  --bg-grad-a: #f4f8fd;
+  --bg-grad-b: #e7f0fb;
+  --surface: #ffffff;
+  --surface-elevated: #fbfdff;
+  --border: #e2e9f3;
+
+  /* 文本 */
+  --text-primary: #0f2540;
+  --text-muted: #5f6b7a;
+
+  /* 品牌强调色（tech-light：浅蓝 + 淡青） */
+  --accent: #2563eb;   /* electric blue */
+  --accent-2: #0891b2; /* cyan / teal   */
+
+  /* 语义状态色 */
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+
+  /* 阴影 */
+  --shadow-card: 0 6px 20px rgba(37, 99, 235, .06);
+  --shadow-hero: 0 12px 30px rgba(37, 99, 235, .18);
+}
