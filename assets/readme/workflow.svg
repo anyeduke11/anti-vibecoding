@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Anti-Vibecoding 双模式审查流程</title>
+  <desc id="desc">Mode 1 快速自检输出冲动指数与人格画像，高分升级到 Mode 2；Mode 2 经五关 grill 访谈后产出开源工具清单与初步 PRD。两者共同遵守“通关前绝不写任何代码”的屏障。</desc>
+
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8fd"/>
+      <stop offset="1" stop-color="#e7f0fb"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#5f6b7a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="380" rx="26" fill="url(#bg2)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="25" fill="none" stroke="#e2e9f3" stroke-width="1.5"/>
+
+  <text x="56" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="24" font-weight="800" fill="#0f2540">双模式审查流程 · Review flow</text>
+
+  <!-- Mode 1 card -->
+  <g id="mode1">
+    <rect x="56" y="76" width="520" height="196" rx="16" fill="#ffffff" stroke="#e2e9f3" stroke-width="1.5"/>
+    <rect x="56" y="76" width="520" height="44" rx="16" fill="#eef4fe"/>
+    <rect x="56" y="104" width="520" height="16" fill="#eef4fe"/>
+    <text x="80" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="800" fill="#0891b2">Mode 1 · 快速自检 Quick Check</text>
+
+    <text x="80" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#0f2540">15 道多选题（5 维度 × 3 题）</text>
+    <text x="80" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#0f2540">→ 冲动指数 0–100 + 开发者人格画像</text>
+    <text x="80" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#0f2540">→ 红 / 黄 / 绿 裁决</text>
+    <text x="80" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#0891b2">高分 → 自动升级 Mode 2</text>
+  </g>
+
+  <!-- upgrade arrow between cards -->
+  <line x1="584" y1="174" x2="620" y2="174" stroke="#5f6b7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="602" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#5f6b7a">高分</text>
+
+  <!-- Mode 2 card -->
+  <g id="mode2">
+    <rect x="624" y="76" width="520" height="196" rx="16" fill="#ffffff" stroke="#e2e9f3" stroke-width="1.5"/>
+    <rect x="624" y="76" width="520" height="44" rx="16" fill="#eef4fe"/>
+    <rect x="624" y="104" width="520" height="16" fill="#eef4fe"/>
+    <text x="648" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="20" font-weight="800" fill="#2563eb">Mode 2 · 深度梳理 Deep Dialogue</text>
+
+    <text x="648" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#0f2540">adversarial “grill me” 五关访谈：</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#ffffff">
+      <rect x="648" y="162" width="64" height="30" rx="8" fill="#2563eb"/><text x="680" y="183" text-anchor="middle">G1</text>
+      <rect x="722" y="162" width="64" height="30" rx="8" fill="#2563eb"/><text x="754" y="183" text-anchor="middle">G2</text>
+      <rect x="796" y="162" width="64" height="30" rx="8" fill="#2563eb"/><text x="828" y="183" text-anchor="middle">G3</text>
+      <rect x="870" y="162" width="64" height="30" rx="8" fill="#2563eb"/><text x="902" y="183" text-anchor="middle">G4</text>
+      <rect x="944" y="162" width="64" height="30" rx="8" fill="#2563eb"/><text x="976" y="183" text-anchor="middle">G5</text>
+    </g>
+
+    <text x="648" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#0f2540">→ 开源工具清单 + 初步 PRD（供二次开发）</text>
+  </g>
+
+  <!-- shared no-code barrier -->
+  <line x1="316" y1="272" x2="316" y2="300" stroke="#5f6b7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="884" y1="272" x2="884" y2="300" stroke="#5f6b7a" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <g id="barrier">
+    <rect x="56" y="304" width="1088" height="52" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+    <rect x="72" y="318" width="26" height="26" rx="6" fill="#dc2626"/>
+    <text x="85" y="338" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="800" fill="#ffffff">!</text>
+    <text x="116" y="337" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="19" font-weight="800" fill="#b91c1c">通关前绝不写任何代码 · No code until you pass</text>
+  </g>
+</svg>

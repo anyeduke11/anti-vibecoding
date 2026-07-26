@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Anti-Vibecoding — 开发前门禁</title>
+  <desc id="desc">左侧为技能名称与一句话价值，右侧为五关审查序列（G1–G5）与“通关前禁止写代码”屏障，以及 PROCEED / PAUSE / ABORT 裁决图例。</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8fd"/>
+      <stop offset="1" stop-color="#e7f0fb"/>
+    </linearGradient>
+    <pattern id="stripes" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="14" fill="#dc2626"/>
+      <rect width="7" height="14" fill="#b91c1c"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="25" fill="none" stroke="#e2e9f3" stroke-width="1.5"/>
+
+  <!-- LEFT: title block -->
+  <g id="title-block" transform="translate(56 0)">
+    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#0891b2">AGENT SKILL · 开发前门禁</text>
+
+    <text x="0" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="56" font-weight="800" fill="#0f2540">Anti-Vibecoding</text>
+
+    <text x="0" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="22" fill="#5f6b7a">把冲动拦在写代码之前</text>
+    <text x="0" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" fill="#5f6b7a">A gatekeeper that blocks impulsive builds before line 1.</text>
+
+    <!-- chips -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="700" fill="#2563eb">
+      <rect x="0" y="214" width="104" height="36" rx="18" fill="#eef4fe" stroke="#c7d6ee"/>
+      <text x="52" y="237" text-anchor="middle">双模式</text>
+      <rect x="120" y="214" width="104" height="36" rx="18" fill="#eef4fe" stroke="#c7d6ee"/>
+      <text x="172" y="237" text-anchor="middle">五关审查</text>
+      <rect x="240" y="214" width="132" height="36" rx="18" fill="#eef4fe" stroke="#c7d6ee"/>
+      <text x="306" y="237" text-anchor="middle">零代码门禁</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: five-gate barrier -->
+  <g id="review-flow" transform="translate(0 0)">
+    <text x="720" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" letter-spacing="1.5" fill="#0891b2">REVIEW FLOW · 审查流程</text>
+
+    <!-- connecting line behind nodes -->
+    <line x1="740" y1="112" x2="1080" y2="112" stroke="#c7d6ee" stroke-width="3"/>
+
+    <!-- nodes G1..G5 -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#ffffff">
+      <circle cx="740" cy="112" r="20" fill="#2563eb"/>
+      <text x="740" y="117" text-anchor="middle">G1</text>
+      <circle cx="825" cy="112" r="20" fill="#2563eb"/>
+      <text x="825" y="117" text-anchor="middle">G2</text>
+      <circle cx="910" cy="112" r="20" fill="#2563eb"/>
+      <text x="910" y="117" text-anchor="middle">G3</text>
+      <circle cx="995" cy="112" r="20" fill="#2563eb"/>
+      <text x="995" y="117" text-anchor="middle">G4</text>
+      <circle cx="1080" cy="112" r="20" fill="#2563eb"/>
+      <text x="1080" y="117" text-anchor="middle">G5</text>
+    </g>
+
+    <!-- flow into barrier -->
+    <line x1="910" y1="132" x2="910" y2="178" stroke="#c7d6ee" stroke-width="3" stroke-dasharray="4 4"/>
+
+    <!-- code glyph behind barrier -->
+    <text x="910" y="214" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700" fill="#dbe5f3">&lt;/&gt;</text>
+
+    <!-- barrier -->
+    <rect x="740" y="180" width="340" height="44" rx="10" fill="url(#stripes)"/>
+    <rect x="740" y="180" width="340" height="44" rx="10" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="910" y="208" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18" font-weight="800" fill="#ffffff" letter-spacing="1">NO CODE · 通关前禁止写代码</text>
+
+    <!-- verdict legend -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#5f6b7a">
+      <circle cx="756" cy="266" r="7" fill="#16a34a"/>
+      <text x="770" y="271">PROCEED</text>
+      <circle cx="896" cy="266" r="7" fill="#d97706"/>
+      <text x="910" y="271">PAUSE</text>
+      <circle cx="1018" cy="266" r="7" fill="#dc2626"/>
+      <text x="1032" y="271">ABORT</text>
+    </g>
+  </g>
+</svg>
